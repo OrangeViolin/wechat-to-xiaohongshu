@@ -2,6 +2,27 @@
 
 一键把微信公众号文章转成小红书轮播图 + 发布文案。
 
+## 📸 效果预览
+
+<table>
+<tr>
+<td width="50%">
+<img src="examples/demo-1.png" alt="观鸟图鉴示例1" />
+</td>
+<td width="50%">
+<img src="examples/demo-2.png" alt="观鸟图鉴示例2" />
+</td>
+</tr>
+<tr>
+<td align="center"><em>封面效果 - 像素风游戏展示</em></td>
+<td align="center"><em>内容卡片 - AI识别 + 图鉴收集</em></td>
+</tr>
+</table>
+
+> 从微信文章自动生成 9 张小红书轮播图，纯信息图设计，视觉吸睛！
+
+---
+
 ## 效果展示
 
 **输入：** 微信文章链接
